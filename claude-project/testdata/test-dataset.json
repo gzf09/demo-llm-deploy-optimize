@@ -1,0 +1,94 @@
+[
+  {
+    "id": 1,
+    "messages": [
+      {"role": "system", "content": "你是一个有帮助的AI助手。"},
+      {"role": "user", "content": "什么是KV Cache？请用一句话解释。"}
+    ],
+    "expected_max_tokens": 80,
+    "category": "短问答"
+  },
+  {
+    "id": 2,
+    "messages": [
+      {"role": "system", "content": "你是一个有帮助的AI助手。"},
+      {"role": "user", "content": "请列出3个大语言模型推理加速的常用方法，每个方法用一句话说明。"}
+    ],
+    "expected_max_tokens": 150,
+    "category": "列表生成"
+  },
+  {
+    "id": 3,
+    "messages": [
+      {"role": "system", "content": "You are a helpful coding assistant."},
+      {"role": "user", "content": "Write a Python function that checks if a string is a palindrome. Keep it simple, no comments needed."}
+    ],
+    "expected_max_tokens": 120,
+    "category": "代码生成"
+  },
+  {
+    "id": 4,
+    "messages": [
+      {"role": "system", "content": "你是一个翻译助手。"},
+      {"role": "user", "content": "请将以下句子翻译成英文：大规模语言模型的推理性能优化是当前AI基础设施领域的核心挑战之一。"}
+    ],
+    "expected_max_tokens": 60,
+    "category": "翻译"
+  },
+  {
+    "id": 5,
+    "messages": [
+      {"role": "system", "content": "你是一个有帮助的AI助手。"},
+      {"role": "user", "content": "Transformer架构中，Multi-Head Attention的作用是什么？请简要回答。"}
+    ],
+    "expected_max_tokens": 100,
+    "category": "知识问答"
+  },
+  {
+    "id": 6,
+    "messages": [
+      {"role": "system", "content": "你是一个数学助手，请一步步解题。"},
+      {"role": "user", "content": "一个GPU每秒可以处理50个token，处理一个包含2000个输入token和500个输出token的请求，假设prefill阶段耗时200ms，请问总的端到端延迟是多少？"}
+    ],
+    "expected_max_tokens": 150,
+    "category": "数学推理"
+  },
+  {
+    "id": 7,
+    "messages": [
+      {"role": "system", "content": "你是一个有帮助的AI助手。"},
+      {"role": "user", "content": "比较vLLM和TensorRT-LLM这两个推理引擎的主要区别，用表格形式呈现。"}
+    ],
+    "expected_max_tokens": 200,
+    "category": "对比分析"
+  },
+  {
+    "id": 8,
+    "messages": [
+      {"role": "system", "content": "You are a helpful AI assistant."},
+      {"role": "user", "content": "Explain the concept of 'Prefix Caching' in LLM inference in 2-3 sentences."}
+    ],
+    "expected_max_tokens": 80,
+    "category": "英文问答"
+  },
+  {
+    "id": 9,
+    "messages": [
+      {"role": "system", "content": "你是一个有帮助的AI助手。请简洁地回答问题。"},
+      {"role": "user", "content": "在Kubernetes中部署一个GPU推理服务，需要注意哪些关键配置？请列出5点。"}
+    ],
+    "expected_max_tokens": 180,
+    "category": "运维知识"
+  },
+  {
+    "id": 10,
+    "messages": [
+      {"role": "system", "content": "你是一个有帮助的AI助手。"},
+      {"role": "user", "content": "你好"},
+      {"role": "assistant", "content": "你好！有什么可以帮你的吗？"},
+      {"role": "user", "content": "帮我写一句关于AI性能优化的slogan，要简短有力。"}
+    ],
+    "expected_max_tokens": 50,
+    "category": "多轮对话"
+  }
+]

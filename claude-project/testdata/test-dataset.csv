@@ -1,0 +1,11 @@
+id,category,system_prompt,user_prompt,expected_max_tokens
+1,短问答,你是一个有帮助的AI助手。,什么是KV Cache？请用一句话解释。,80
+2,列表生成,你是一个有帮助的AI助手。,请列出3个大语言模型推理加速的常用方法，每个方法用一句话说明。,150
+3,代码生成,You are a helpful coding assistant.,Write a Python function that checks if a string is a palindrome. Keep it simple.,120
+4,翻译,你是一个翻译助手。,请将以下句子翻译成英文：大规模语言模型的推理性能优化是当前AI基础设施领域的核心挑战之一。,60
+5,知识问答,你是一个有帮助的AI助手。,Transformer架构中Multi-Head Attention的作用是什么？请简要回答。,100
+6,数学推理,你是一个数学助手请一步步解题。,一个GPU每秒处理50个token处理2000输入+500输出token的请求prefill耗时200ms总端到端延迟是多少？,150
+7,对比分析,你是一个有帮助的AI助手。,比较vLLM和TensorRT-LLM的主要区别用表格形式呈现。,200
+8,英文问答,You are a helpful AI assistant.,Explain the concept of Prefix Caching in LLM inference in 2-3 sentences.,80
+9,运维知识,你是一个有帮助的AI助手。请简洁地回答问题。,在Kubernetes中部署GPU推理服务需要注意哪些关键配置？列出5点。,180
+10,多轮对话,你是一个有帮助的AI助手。,帮我写一句关于AI性能优化的slogan要简短有力。,50

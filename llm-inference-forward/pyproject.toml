@@ -1,0 +1,128 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "openai_forward"
+description = "🚀 OpenAI-Forward 是一个专为大型语言模型设计的高级转发代理，提供包括用户请求速率控制、Token速率限制和自定义API密钥等增强功能。该服务可用于代理本地模型和云端模型。OpenAI API Reverse Proxy"
+authors = [
+    { name = "kunyuan", email = "beidongjiedeguang@gmail.com" },
+]
+license = "MIT"
+requires-python = ">=3.8"
+readme = "README.md"
+keywords = ["openai", "chatgpt", "openai-api", "openai-proxy", "OpenAI API Forwarding", "streaming-api", "fastapi", "python"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3"
+]
+
+dependencies = [
+    "transformers",
+    "loguru>=0.7.0",
+    "fastapi>=0.90.0",
+    "uvicorn>=0.21.0",
+    "orjson>=0.9",
+    "python-dotenv",
+    "rich",
+    "fire",
+    "pytz",
+    "slowapi==0.1.9",
+    "aiohttp>=3.8.5",
+    "flaxkv[client]>=0.2.7",
+    "httpx[http2]>=0.26.0",
+    "msgpack",
+    "tiktoken>=0.5.1",
+    "tomli",
+    "tomli-w",
+    "pyzmq",
+    "pyyaml",
+    "litellm",
+    "pandas",
+    "openpyxl>=3.1.0",
+]
+
+dynamic = ["version"]
+
+[project.urls]
+Homepage = "https://github.com/KenyonY/openai-forward"
+Documentation = "https://github.com/KenyonY/openai-forward#openai-forward"
+Issues = "https://github.com/KenyonY/openai-forward/issues"
+Source = "https://github.com/KenyonY/openai-forward"
+
+[project.optional-dependencies]
+test = [
+    "pytest",
+    "pytest-aiohttp",
+    "twisted",
+    "trio",
+    "psutil",
+    "openai>=1.3.0",
+]
+webui = [
+    "streamlit~=1.30.0",
+]
+
+benchmark = [
+    "openai>=1.3.0",
+]
+
+
+dev = [
+    "openai>=1.3.0",
+    "sparrow-python",
+    "schedule",
+]
+
+[project.scripts]
+openai_forward = "openai_forward.__main__:main"
+openai-forward = "openai_forward.__main__:main"
+aifd = "openai_forward.__main__:main"
+
+[tool.hatch.version]
+path = "openai_forward/__init__.py"
+
+#[tool.isort]
+#profile = "black"
+#
+#[tool.black]
+#line-length = 88
+#exclude = '''
+#/(
+#    \.git
+#    | \.hg
+#    | \.mypy_cache
+#    | \.tox
+#    | \.venv
+#    | _build
+#    | buck-out
+#    | build
+#    | dist
+#)/
+#'''
+
+[tool.ruff]
+line-length = 100
+select = [         # 选择的规则
+    "F",
+    "E",
+    "W",
+    "UP",
+    "PERF",
+]
+ignore = ["F401"]  # 忽略的规则
+
+[tool.hatch.build]
+include = [
+    "openai_forward/**/*.py",
+]
+exclude = [
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["openai_forward"]
+
+[tool.rye]
+managed = true
+dev-dependencies = []

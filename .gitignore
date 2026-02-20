@@ -29,8 +29,18 @@ build/
 *.log
 npm-debug.log*
 
+# Documents
+*.xlsx
+*.xls
+*.doc
+*.docx
+*.zip
+
 # Python
 __pycache__/
 *.pyc
 .venv/
 venv/
+
+# Database
+*.db
